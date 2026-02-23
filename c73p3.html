@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <title>
+            operaters
+        </title>
+    </head>
+    <body>
+        <h1>JavaScript Operators</h1>
+        <p id="one"></p>
+        <p id="two"></p>
+        <p id="three"></p>
+        <p id="four"></p>
+        <p id="five"></p>
+        <script>
+            var A = 5;
+            var B = 8;
+            var sum = A+B;
+            var sub = A-B;
+            var mul = A*B;
+            var div = A/B;
+            document.getElementById('one').innerHTML = ' the sum of A and B is '+ sum;
+            document.getElementById('two').innerHTML = ' the sub of A and B is '+ sub;
+            document.getElementById('three').innerHTML = ' the mul of A and B is '+ mul;
+            document.getElementById('four').innerHTML = ' the div of A and B is '+ div;
+            A+=3;
+            document.getElementById('five').innerHTML = ' the value of A after A+=3 is '+ A;
+        </script>
+    </body>
+</html>
